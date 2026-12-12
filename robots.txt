@@ -1,21 +1,30 @@
-# AI training crawlers: rights reserved under Art. 4(3), Directive (EU) 2019/790
-User-agent: GPTBot
+# AI training: rights reserved under Art. 4(3), Directive (EU) 2019/790
+
+# Shared AI-training opt-out (IETF AI Preferences draft),
+# announced by Google, Microsoft, OpenAI and Anthropic in October 2026
+User-agent: __usage_ai-training
 Disallow: /
 
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: meta-externalagent
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: Bytespider
+# AI training crawlers, named one by one
+User-agent: GPTBot                        # OpenAI
+User-agent: ClaudeBot                     # Anthropic
+User-agent: anthropic-ai                  # Anthropic (older name)
+User-agent: Google-Extended               # Google (Gemini)
+User-agent: Applebot-Extended             # Apple
+User-agent: meta-externalagent            # Meta
+User-agent: FacebookBot                   # Meta
+User-agent: MistralAI-Training            # Mistral
+User-agent: GrokBot                       # xAI (Grok)
+User-agent: xAI-Grok                      # xAI (Grok)
+User-agent: DeepSeekBot                   # DeepSeek
+User-agent: Bytespider                    # ByteDance
+User-agent: TikTokSpider                  # ByteDance
+User-agent: QwenBot                       # Alibaba (Qwen)
+User-agent: ERNIEBot                      # Baidu (ERNIE)
+User-agent: Hunyuan                       # Tencent (Hunyuan)
+User-agent: KimiBot                       # Moonshot (Kimi)
+User-agent: MoonshotBot                   # Moonshot (Kimi)
+User-agent: cohere-training-data-crawler  # Cohere
+User-agent: PanguBot                      # Huawei (Pangu)
+User-agent: CCBot                         # Common Crawl
 Disallow: /
